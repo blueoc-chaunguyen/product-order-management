@@ -1,0 +1,35 @@
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+}
+
+.card {
+  width: min(520px, 100%);
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 22px;
+  text-align: center;
+  display: grid;
+  gap: 10px;
+}
+
+.code {
+  font-size: 64px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: rgba(37, 99, 235, 0.9);
+}
+
+.title {
+  font-weight: 800;
+  font-size: 18px;
+}
+
+.sub {
+  color: var(--muted);
+}
+

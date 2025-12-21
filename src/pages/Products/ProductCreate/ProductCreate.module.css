@@ -1,0 +1,33 @@
+.page {
+  display: grid;
+  gap: 12px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.title {
+  margin: 0;
+  font-size: 22px;
+}
+
+.error {
+  color: var(--danger);
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.notice {
+  border: 1px solid rgba(22, 163, 74, 0.25);
+  background: rgba(22, 163, 74, 0.08);
+  color: var(--success);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+

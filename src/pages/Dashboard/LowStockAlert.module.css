@@ -1,0 +1,41 @@
+.list {
+  display: grid;
+  gap: 8px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  background: rgba(16, 24, 40, 0.02);
+  border-radius: 12px;
+}
+
+.name {
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.link {
+  color: var(--text);
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.stock {
+  font-weight: 900;
+  color: var(--warning);
+}
+
+.critical {
+  color: var(--danger);
+}
+
+.empty {
+  color: var(--muted);
+}
+

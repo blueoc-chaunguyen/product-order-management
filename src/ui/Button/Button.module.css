@@ -1,0 +1,36 @@
+.btn {
+  appearance: none;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.04s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.primary {
+  background: var(--primary);
+  border-color: rgba(37, 99, 235, 0.4);
+  color: white;
+}
+
+.secondary {
+  background: white;
+  color: var(--text);
+}
+
+.danger {
+  background: var(--danger);
+  border-color: rgba(220, 38, 38, 0.5);
+  color: white;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+

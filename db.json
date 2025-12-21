@@ -1,0 +1,154 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Mouse",
+      "description": "Ergonomic wireless mouse with adjustable DPI and long battery life.",
+      "price": 24.99,
+      "stock": 68,
+      "imageUrl": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=800",
+      "status": "Active",
+      "createdAt": "2025-11-01T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard",
+      "description": "Compact mechanical keyboard with hot-swappable switches and RGB lighting.",
+      "price": 89.5,
+      "stock": 7,
+      "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800",
+      "status": "Active",
+      "createdAt": "2025-11-05T08:15:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "USB-C Hub",
+      "description": "7-in-1 USB-C hub with HDMI, SD card reader, and multiple USB ports.",
+      "price": 39.99,
+      "stock": 3,
+      "imageUrl": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?w=800",
+      "status": "Inactive",
+      "createdAt": "2025-11-10T12:30:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "27-inch Monitor",
+      "description": "27-inch IPS monitor with 144Hz refresh rate and QHD resolution.",
+      "price": 279.0,
+      "stock": 12,
+      "imageUrl": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=800",
+      "status": "Active",
+      "createdAt": "2025-11-20T09:40:00.000Z"
+    },
+    {
+      "id": 5,
+      "name": "Laptop Stand",
+      "description": "Aluminum laptop stand with adjustable height and improved airflow.",
+      "price": 29.0,
+      "stock": 120,
+      "imageUrl": "https://images.unsplash.com/photo-1555571913-2a1f270fb1b0?w=800",
+      "status": "Active",
+      "createdAt": "2025-11-25T14:05:00.000Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1001,
+      "customerName": "Nguyen Van A",
+      "customerEmail": "a.nguyen@example.com",
+      "createdAt": "2025-12-01T03:20:00.000Z",
+      "updatedAt": "2025-12-01T03:20:00.000Z",
+      "status": "Pending",
+      "items": [
+        {
+          "productId": 1,
+          "name": "Wireless Mouse",
+          "imageUrl": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=800",
+          "price": 24.99,
+          "quantity": 2
+        }
+      ],
+      "shippingFee": 5,
+      "subtotal": 49.98,
+      "total": 54.98,
+      "timeline": [
+        {
+          "date": "2025-12-01T03:20:00.000Z",
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "customerName": "Tran Thi B",
+      "customerEmail": "b.tran@example.com",
+      "createdAt": "2025-12-03T09:10:00.000Z",
+      "updatedAt": "2025-12-04T10:35:00.000Z",
+      "status": "Processing",
+      "items": [
+        {
+          "productId": 2,
+          "name": "Mechanical Keyboard",
+          "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800",
+          "price": 89.5,
+          "quantity": 1
+        },
+        {
+          "productId": 5,
+          "name": "Laptop Stand",
+          "imageUrl": "https://images.unsplash.com/photo-1555571913-2a1f270fb1b0?w=800",
+          "price": 29.0,
+          "quantity": 1
+        }
+      ],
+      "shippingFee": 0,
+      "subtotal": 118.5,
+      "total": 118.5,
+      "timeline": [
+        {
+          "date": "2025-12-03T09:10:00.000Z",
+          "status": "Pending"
+        },
+        {
+          "date": "2025-12-04T10:35:00.000Z",
+          "status": "Processing"
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "customerName": "Le Van C",
+      "customerEmail": "c.le@example.com",
+      "createdAt": "2025-12-10T16:45:00.000Z",
+      "updatedAt": "2025-12-11T08:02:00.000Z",
+      "status": "Completed",
+      "items": [
+        {
+          "productId": 4,
+          "name": "27-inch Monitor",
+          "imageUrl": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=800",
+          "price": 279.0,
+          "quantity": 1
+        }
+      ],
+      "shippingFee": 10,
+      "subtotal": 279.0,
+      "total": 289.0,
+      "timeline": [
+        {
+          "date": "2025-12-10T16:45:00.000Z",
+          "status": "Pending"
+        },
+        {
+          "date": "2025-12-10T18:00:00.000Z",
+          "status": "Processing"
+        },
+        {
+          "date": "2025-12-11T08:02:00.000Z",
+          "status": "Completed"
+        }
+      ]
+    }
+  ]
+}
+

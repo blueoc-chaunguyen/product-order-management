@@ -1,0 +1,11 @@
+.wrap {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.locked {
+  color: var(--muted);
+  font-weight: 700;
+}
+
